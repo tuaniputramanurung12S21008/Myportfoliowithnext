@@ -24,10 +24,12 @@ export default function Skills() {
   const middleOrbit = skills.slice(3, 8);  
   const outerOrbit = skills.slice(8);      
 
-  const isTextOnly = (name) => ["REST API", "Odoo", "Java","Tableau"].includes(name);
+  const isTextOnly = (name: string) => ["REST API", "Odoo", "Java","Tableau"].includes(name);
 
   return (
-    <section className="py-32 px-6 bg-[#0B1120] text-white overflow-hidden">
+    <section
+  id="skills"
+  className="py-32 px-6 bg-[#0B1120] text-white scroll-mt-24">
       {/* CSS Animation: Kecepatan putaran ring dan item harus sama agar saling mengunci posisi tegak */}
       <style jsx global>{`
         @keyframes custom-spin {

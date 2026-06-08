@@ -2,7 +2,10 @@ import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 export default function Contact() {
   return (
-    <section className="py-32 px-6 bg-[#0B1120] text-white">
+    <section
+  id="contact"
+  className="py-32 px-6 bg-[#0B1120] text-white scroll-mt-24"
+>
 
       <div className="max-w-4xl mx-auto text-center">
 
@@ -26,7 +29,7 @@ export default function Contact() {
 
           {/* Email */}
           <a
-            href="mailto:your.email@example.com"
+            href="mailto:tuanimanurung17@gmail.com"
             className="
               flex items-center gap-3
               px-6 py-4
@@ -44,7 +47,7 @@ export default function Contact() {
 
           {/* GitHub */}
           <a
-            href="https://github.com/"
+            href="https://github.com/tuaniputramanurung12S21008/"
             target="_blank"
             className="
               flex items-center gap-3
@@ -63,7 +66,7 @@ export default function Contact() {
 
           {/* LinkedIn */}
           <a
-            href="https://linkedin.com/"
+            href="https://www.linkedin.com/in/tuani-putra-0ba61a227//"
             target="_blank"
             className="
               flex items-center gap-3

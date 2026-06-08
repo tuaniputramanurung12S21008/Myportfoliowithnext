@@ -2,7 +2,9 @@ import Image from "next/image";
 
 export default function About() {
   return (
-    <section className="py-32 px-6 bg-[#0F172A] text-white">
+    <section
+  id="about"
+  className="py-32 px-6 bg-[#0F172A] text-white scroll-mt-24">
 
       <div className="max-w-6xl mx-auto">
 

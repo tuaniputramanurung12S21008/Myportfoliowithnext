@@ -50,19 +50,12 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html
-      lang="en"
-      className="h-full antialiased"
-    >
-      <body
-        className={`${inter.className} min-h-full flex flex-col`}
-      >
-        {children}
-      </body>
+    <html lang="en" className="scroll-smooth">
+      <body>{children}</body>
     </html>
   );
 }

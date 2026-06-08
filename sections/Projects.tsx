@@ -6,34 +6,40 @@ const projects = [
     description:
       "Developed a hybrid ARIMA–LSTM with Attention model for predicting student stress levels using time-series physiological and daily activity data, including preprocessing, residual learning, and forecasting evaluation.",
     tech: ["Python", "TensorFlow", "ARIMA", "LSTM"],
-    github: "#",
+    github: "https://github.com/tuaniputramanurung12S21008/TASI-2425-109",
+    documentation: "https://github.com/tuaniputramanurung12S21008/TASI-2425-109",
   },
   {
     title: "Web & Android Church Information System",
     description:
       "Developed a web–Android information system for managing church member data using Laravel and MySQL, enabling centralized data storage, real-time congregation management, and improved communication and event coordination.",
     tech: ["Laravel", "MySQL", "REST API", "Kotlin", "Java"],
-    github: "#",
+    github: "https://github.com/tuaniputramanurung12S21008/PSI-SIGRA",
+    documentation: "https://github.com/tuaniputramanurung12S21008/PSI-SIGRA",
   },
   {
     title: "Comparison Of the Effectiveness of IR Methods",
     description:
       "Developed an intelligent document retrieval system using TF-IDF ranking, semantic search with embedding models, and keyword proximity indexing to improve search relevance and retrieval accuracy.",
     tech: ["Python", "Machine Learning"],
-    github: "#",
+    github: "https://github.com/tuaniputramanurung12S21008/Comparison-of-the-Effectiveness-of-IR-Methods",
+    documentation: "https://github.com/tuaniputramanurung12S21008/Comparison-of-the-Effectiveness-of-IR-Methods"
   },
   {
     title: "House Price prediction (LightGBM)",
     description:
       "Developed a house price prediction system using the LightGBM algorithm with feature engineering and hyperparameter tuning, and deployed the model through a Flask-based web application.",
     tech: ["Python", "Machine Learning"],
-    github: "#",
+    github: "https://github.com/tuaniputramanurung12S21008/House-Prices-Kelompok-2",
+    documentation: "https://github.com/tuaniputramanurung12S21008/House-Prices-Kelompok-2",
   },
 ];
 
 export default function Projects() {
   return (
-    <section className="py-32 px-6 bg-[#0F172A] text-white">
+    <section
+    id="projects"
+    className="py-32 px-6 bg-[#0B1120] text-white scroll-mt-24">
       <div className="max-w-6xl mx-auto">
         
         {/* Section Header */}
@@ -103,7 +109,9 @@ export default function Projects() {
 
               {/* Button: mt-auto memastikan tombol selalu sejajar di paling bawah */}
               <a
-                href={project.github}
+                href={project.documentation}
+                target="_blank"
+                rel="nooper noreferrer"
                 className="
                   mt-auto
                   text-center
@@ -127,7 +135,7 @@ export default function Projects() {
             </div>
           ))}
 
-        </div>
+         </div>
       </div>
     </section>
   );
