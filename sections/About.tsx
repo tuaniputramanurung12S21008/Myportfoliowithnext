@@ -47,7 +47,7 @@ export default function About() {
               >
 
                 <Image
-                  src="/Image/foto_resmi.jpg"
+                  src="/Image/foto_resmi.JPG"
                   alt="Profile"
                   fill
                   className="
